@@ -6,6 +6,7 @@
 <p>Minecraft Bedrock Addon/Marketplace Developer</p>
 <h2><a href="https://github.com/Hero-Wether/Hero_Wether/wiki/Portfolio">Portfolio</a></h2>
 <h2><a href="https://github.com/Hero-Wether/Hero_Wether/wiki/Resume">Resume</a></h2>
+<h5>You can contact me by Email : cmidnight.dev@gmail.com</h5>
 
 </body>
 </html>
