@@ -8,7 +8,7 @@
 <h2>Resources</h2>
   <p>-3D Modeling<br>-Animation<br>-Block and Entity Texturing<br></p>
 <h2>Other</h2>
-  <p>-World Building<br></p>
+  <p>-World Building<br>-Story Development</p>
 <h2>Teams I've Worked With</h2>
 	<p>-Spectral Studios<br>-Voxel Labs</p>
 </body>
