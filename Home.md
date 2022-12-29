@@ -7,7 +7,7 @@
 <h2><a href="https://github.com/Hero-Wether/Hero_Wether/wiki/Portfolio">Portfolio</a></h2>
 <h2><a href="https://github.com/Hero-Wether/Hero_Wether/wiki/Resume">Resume</a></h2>
 <h2>Contact Methods</h2>
-<p>Email : cmidnight.dev@gmail.com<br>Discord : Hero_Wether#0651</p>
+<p>Discord : Hero_Wether#0651</p>
 
 </body>
 </html>
