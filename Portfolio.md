@@ -15,7 +15,7 @@
 
 <h1>Public Maps/Addons</h1>
 
-<h2><a href="https://www.voxellabstudios.com/post/sweeping-edge">Sweeping Edge!</a></h2>
+<h2>Sweeping Edge!</h2>
 <h5>Team : Voxel Labs</h5>
 <h5>Role : Solo Developer</h5>
 
