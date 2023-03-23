@@ -12,6 +12,10 @@
 <h5>Team : Voxel Labs</h5>
 <h5>Role : Junior Developer</h5>
 
+<h2>Custom Hearts One Block</h2>
+<h5>Team : BlueCheese Creations</h5>
+<h5>Role : Lead Developer</h5>
+
 
 <h1>Public Maps/Addons</h1>
 
