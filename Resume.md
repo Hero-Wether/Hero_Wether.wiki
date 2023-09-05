@@ -12,6 +12,6 @@
 <h2>Other</h2>
   <p>-World Building<br>-Story Development</p>
 <h2>Teams I've Worked With</h2>
-	<p>-Spectral Studios<br>-Voxel Labs</p>
+	<p>-Spectral Studios<br>-Voxel Labs<br>-BlueCheese Creation</p>
 </body>
 </html>
