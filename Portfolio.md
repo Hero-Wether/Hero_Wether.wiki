@@ -18,14 +18,21 @@
 
 
 <h1>Public Maps/Addons</h1>
+<h6>Note: "Sweeping Edge!" and "Better Pets" have been removed from Voxel Lab's Site due to being outdated
 
 <h2>Sweeping Edge!</h2>
-<h5>Team : Voxel Labs</h5>
+<h5>Team : Voxel Labs Studios</h5>
 <h5>Role : Solo Developer</h5>
 
-<h2><a href="https://www.voxellabstudios.com/post/better-pets">Better Pets</a></h2>
-<h5>Team : Voxel Labs</h5>
+<h2>Better Pets</h2>
+<h5>Team : Voxel Labs Studios</h5>
 <h5>Role : Solo Developer</h5>
+
+<h2><a href="https://www.voxellabstudios.com/post/feather-plucking-good">Feather Plucking Good</a></h2>
+<h5>Team : Voxel Labs Studios</h5>
+<h5>Role : Solo Developer</h5>
+
+
 
 </body>
 </html>
