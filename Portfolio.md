@@ -18,7 +18,7 @@
 
 
 <h1>Public Maps/Addons</h1>
-<h6>Note: "Sweeping Edge!" and "Better Pets" have been removed from Voxel Lab's Site due to being outdated
+<h6>Note: "Sweeping Edge!" and "Better Pets" have been removed from Voxel Lab's Site due to being outdated</h6>
 
 <h2>Sweeping Edge!</h2>
 <h5>Team : Voxel Labs Studios</h5>
